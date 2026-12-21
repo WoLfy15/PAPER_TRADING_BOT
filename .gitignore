@@ -1,0 +1,11 @@
+# Local credentials and runtime state
+.env
+agent_state.json
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated backtest output
+backtest/out/
